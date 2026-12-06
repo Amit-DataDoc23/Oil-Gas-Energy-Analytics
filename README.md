@@ -5,6 +5,8 @@ This repository contains a **Power BI interactive dashboard** designed for the O
 The report integrates **Executive, Operational, and Sustainability/Maintenance layers**, along with a **Drill‑through page** and a **customized tooltip** for deeper insights.
 
 The dashboard provides a **360° view of production, revenue, downtime, emissions, and safety metrics** across regions, site types, and facilities.
+## Project Animated view
+![Demo](https://github.com/Amit-DataDoc23/Oil-Gas-Energy-Analytics/blob/13164afa3e090e3897556df075997db6ba1c864b/Animated_View.gif)
 
 ---
 
@@ -83,5 +85,4 @@ The dashboard provides a **360° view of production, revenue, downtime, emission
 
 ## 👨‍💻 Author
 **Amit Mohan Srivastav**  
-[LinkedIn](https://www.linkedin.com/in/amit-mohan-srivastav) 
-| amit.mohan.inbox@gmail.com
+ Connect on [LinkedIn](https://www.linkedin.com/in/amit-mohan-srivastav/) | [Portfolio](https://amit-mohan-srivastav.lovable.app/#home)| amit.mohan.inbox@gmail.com
